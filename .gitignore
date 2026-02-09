@@ -1,0 +1,84 @@
+# =========================
+# .NET / C#
+# =========================
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Rider / VS / MSBuild
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+# =========================
+# Visual Studio Code
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# =========================
+# .NET MAUI
+# =========================
+# MAUI generated folders
+Platforms/*/bin/
+Platforms/*/obj/
+
+# Android
+*.keystore
+*.jks
+*.apk
+*.aab
+
+# iOS / MacCatalyst
+*.app
+*.dSYM
+*.ipa
+*.xcarchive
+*.xcuserdata/
+
+# =========================
+# NuGet
+# =========================
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+secrets.json
+appsettings.Development.json
+
+# =========================
+# Test results
+# =========================
+TestResults/
+*.trx
+*.coverage
+
+*.docx
