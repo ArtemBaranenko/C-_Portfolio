@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Portfolio_AB.MainPage">
+
+       <ScrollView>
+              <Grid Padding="20"
+                    RowSpacing="10"
+                    ColumnSpacing="10">
+
+                     <Grid.RowDefinitions>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                     </Grid.RowDefinitions>
+
+                     <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+
+                     </Grid.ColumnDefinitions>
+
+                     <Entry x:Name="GivenName"
+                            Grid.Row="0"
+                            Grid.Column="0"
+                            Placeholder="Given Name"/>
+                     <Entry x:Name="FamilyName"
+                            Grid.Row="0"
+                            Grid.Column="1"
+                            Placeholder="Family Name"/>
+                     <Entry x:Name="GenderIdentity"
+                            Grid.Row="0"
+                            Grid.Column="2"
+                            Placeholder="Gender Identity"/>
+                     <Entry x:Name="GrossSalary"
+                            Grid.Row="0"
+                            Grid.Column="3"
+                            Placeholder="GrossSalary"/>
+                     <Entry x:Name="SupervisorId"
+                            Grid.Row="0"
+                            Grid.Column="4"
+                            Placeholder="Supervisor Id"/>
+                     <Entry x:Name="BranchId"
+                            Grid.Row="0"
+                            Grid.Column="5"
+                            Placeholder="Branch Id"/>
+
+                     <Button Text="Add"
+                             Grid.Row="1"
+                             Grid.Column="0"
+                             Clicked="OnAddClicked"/>
+                     <Button Text="Remove"
+                             Grid.Row="1"
+                             Grid.Column="1"
+                             Clicked="OnDeleteClicked"/>
+                     <Button Text="Search"
+                             Grid.Row="1"
+                             Grid.Column="2"
+                             Clicked="OnSearchClicked"/>
+                     <Button Text="Edit"
+                             Grid.Row="1"
+                             Grid.Column="3"
+                             Clicked="OnSaveClicked"/>
+
+                     <CollectionView x:Name="EmployeesCollection"
+                                     Background="Gray"
+                                     Grid.Row="2"
+                                     Grid.Column="0"
+                                     Grid.ColumnSpan="6"
+                                     Grid.RowSpan="2"
+                                     SelectionMode="Single"
+                                     SelectionChanged="SelectionChangedEmployees"/>
+
+                     <Button Text="Load By Branches"
+                             Grid.Row="1"
+                             Grid.Column="4"
+                             Clicked="OnLoadJoinedClicked"/>
+                     <Button Text="Load All"
+                             Grid.Row="1"
+                             Grid.Column="5"
+                             Clicked="OnLoadAllClicked"/>
+
+                     <Button Text="Show Less Than"
+                             Grid.Row="4"
+                             Grid.Column="0"
+                             Grid.ColumnSpan="2"
+                             Clicked="OnShowLessClicked"/>
+                     <Button Text="Show More Than"
+                             Grid.Row="4"
+                             Grid.Column="2"
+                             Grid.ColumnSpan="2"
+                             Clicked="OnShowMoreClicked"/>
+                     <Button Text="Total Sales"
+                             Grid.Row="4"
+                             Grid.Column="4"
+                             Grid.ColumnSpan="2"
+                             Clicked="OnTotalSalesClicked"/>
+              </Grid>
+       </ScrollView>
+
+</ContentPage>
